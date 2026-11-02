@@ -1,0 +1,14 @@
+{
+  "ponytail": {
+    "source": "https://github.com/DietrichGebert/ponytail",
+    "commit": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+    "path": "skills/ponytail/SKILL.md",
+    "license": "MIT"
+  },
+  "grill-me": {
+    "source": "https://github.com/satya-janghu/agent-skills",
+    "commit": "24b06ad34ef7b8ac46f666794e64a975bdd7fb9d",
+    "path": "skills/grill-me/SKILL.md",
+    "license": "MIT"
+  }
+}
